@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- כותרת האתר -->
+    <title>Liel Jungle</title>
+
+    <!-- פונטים מגוגל -->
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- קישור לקובץ העיצוב החיצוני -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- קישור לקובץ הסקריפט החיצוני -->
+    <!-- המילה דיפר אומרת שהקוד ירוץ רק אחרי שהעמוד נטען -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- כותרת עליונה -->
+    <header>
+        <h1>Welcome to the Jungle!</h1>
+        <p class="subtitle">Click an animal or press its key on the keyboard</p>
+    </header>
+
+    <!-- התוכן הראשי -->
+    <!-- כפתור לכל חיה, והמזהה של כל כפתור הוא האות של המקש שלו -->
+    <main>
+        <section class="animals">
+            <button class="animal" id="w"><span class="key">w</span><span class="name">Elephant</span></button>
+            <button class="animal" id="a"><span class="key">a</span><span class="name">Wolf</span></button>
+            <button class="animal" id="s"><span class="key">s</span><span class="name">Horse</span></button>
+            <button class="animal" id="d"><span class="key">d</span><span class="name">Cow</span></button>
+            <button class="animal" id="f"><span class="key">f</span><span class="name">Donkey</span></button>
+            <button class="animal" id="j"><span class="key">j</span><span class="name">Rooster</span></button>
+            <button class="animal" id="k"><span class="key">k</span><span class="name">Sheep</span></button>
+            <button class="animal" id="l"><span class="key">l</span><span class="name">Dog</span></button>
+        </section>
+
+    </main>
+
+    <!-- כותרת תחתונה עם כפתור המוזיקה -->
+    <footer>
+        <p id="musicMessage" class="music-message">Click anywhere on the page to start the jungle music</p>
+        <div class="controls">
+            <button id="musicBtn" class="btn">Pause Music</button>
+        </div>
+        <p>Made by Liel</p>
+    </footer>
+
+</body>
+</html>
